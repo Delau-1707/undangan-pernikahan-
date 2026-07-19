@@ -1,0 +1,180 @@
+/* Pengaturan Dasar */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fcfbf7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navigasi Utama */
+nav {
+  background-color: #2c2115;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #f1eae2;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+/* Pembungkus Konten Utama */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Section */
+section {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  text-align: center;
+}
+
+h2 {
+  font-family: "Playfair Display", serif;
+  color: #8b5a2b;
+  font-size: 28px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #cd853f;
+  font-size: 20px;
+  margin-top: 15px;
+}
+
+mark {
+  background-color: #fcf4d8;
+  color: #8b5a2b;
+  padding: 2px 6px;
+  font-weight: bold;
+}
+
+.responsive-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.map-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.map-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Tabel */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th,
+td {
+  border: 1px solid #eee;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #8b5a2b;
+  color: white;
+}
+
+/* Form */
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  background-color: #8b5a2b;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+  font-size: 16px;
+}
+
+/* Tombol Tautan */
+.btn-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #cd853f;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  margin: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #2c2115;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+footer a {
+  color: #d4af37;
+  text-decoration: none;
+}

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Konfirmasi kehadiran Anda melalui formulir RSVP online dan lihat peta petunjuk jalan lokasi pernikahan Hanif &amp; Kaila di sini."
+    />
+    <title>RSVP &amp; Kontak - Undangan Digital Hanif &amp; Kaila</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cloudflare.com" />
+  </head>
+  <body>
+    <nav>
+      <a href="index.html">BERANDA</a>
+      <a href="tentang.html">PROFIL MEMPELAI</a>
+      <a href="kontak.html">RSVP &amp; KONTAK</a>
+    </nav>
+
+    <main>
+      <section>
+        <h2>Konfirmasi Kehadiran (RSVP)</h2>
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="nama_tamu">Nama Lengkap Tamu:</label>
+            <input
+              type="text"
+              id="nama_tamu"
+              name="nama"
+              required
+              placeholder="Tuliskan nama lengkap Anda"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email_tamu">Alamat Email:</label>
+            <input
+              type="email"
+              id="email_tamu"
+              name="email"
+              required
+              placeholder="nama@email.com"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="tel_tamu">Nomor Telepon/WhatsApp:</label>
+            <input
+              type="tel"
+              id="tel_tamu"
+              name="telepon"
+              required
+              placeholder="Contoh: 0812345678"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="tgl_konfirmasi">Tanggal Pengisian Form:</label>
+            <input type="date" id="tgl_konfirmasi" name="tanggal" />
+          </div>
+
+          <div class="form-group">
+            <label for="status_hadir">Konfirmasi Kehadiran:</label>
+            <select id="status_hadir" name="kehadiran" required>
+              <option value="">-- Pilih Status --</option>
+              <option value="hadir">Ya, Saya Akan Hadir</option>
+              <option value="ragu">Masih Ragu-ragu</option>
+              <option value="absen">Maaf, Tidak Bisa Hadir</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="ucapan_doa">Ucapan Selamat &amp; Doa Restu:</label>
+            <textarea
+              id="ucapan_doa"
+              name="pesan"
+              rows="4"
+              placeholder="Tuliskan doa terbaik Anda untuk kedua mempelai..."
+            ></textarea>
+          </div>
+
+          <input type="submit" value="Kirim Konfirmasi" />
+        </form>
+      </section>
+
+      <section>
+        <h2>Lokasi Maps &amp; Kontak Resmi</h2>
+        <p>
+          Jika memerlukan bantuan rute perjalanan, silakan hubungi kontak
+          panitia atau ikuti peta navigasi di bawah ini:
+        </p>
+
+        <p>
+          <a href="tel:+628123456789" class="btn-link"
+            ><i class="fas fa-phone"></i> Telepon Panitia</a
+          >
+          <a href="mailto:panitia@wedding.com" class="btn-link"
+            ><i class="fas fa-envelope"></i> Email Panitia</a
+          >
+        </p>
+
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d286581.11639346275!2d103.88371538018747!3d0.929934898214302!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31d9bce8c054ce05%3A0x3039d80b220cbb0!2sBatam%2C%20Kota%20Batam%2C%20Kepulauan%20Riau!5e0!3m2!1sid!2sid!4v1784362503917!5m2!1sid!2sid"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+
+        <p>
+          Kunjungi situs resmi pesantren kami untuk info penginapan tamu di
+          <a href="https://google.com" target="_blank">Situs Resmi Pesantren</a
+          >.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 Hanif &amp; Kaila Wedding. All Rights Reserved. |
+        <a href="mailto:nikah@hanifkaila.com">nikah@hanifkaila.com</a>
+      </p>
+    </footer>
+  </body>
+</html>
